@@ -1,0 +1,1231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multiplan Used Laptop Buying Checklist — HP EliteBook 845 G8</title>
+  <style>
+    /* ==========================================================================
+       Design Tokens & Base Reset
+       ========================================================================== */
+    :root {
+      --bg-primary: #090d16;
+      --bg-secondary: #0f172a;
+      --surface: rgba(17, 24, 39, 0.78);
+      --surface-hover: rgba(30, 41, 59, 0.92);
+      --surface-checked: rgba(16, 185, 129, 0.10);
+      --surface-danger-checked: rgba(239, 68, 68, 0.12);
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.15);
+      --danger: #f87171;
+      --danger-border: rgba(248, 113, 113, 0.36);
+      --danger-soft: rgba(239, 68, 68, 0.14);
+      --warn: #fbbf24;
+      --warn-soft: rgba(251, 191, 36, 0.14);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-card: 0 12px 32px -12px rgba(0, 0, 0, 0.65), inset 0 1px 0 0 rgba(255, 255, 255, 0.06);
+      --transition: 180ms cubic-bezier(0.22, 1, 0.36, 1);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.5;
+      color: var(--text-primary);
+      background-color: var(--bg-primary);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(56, 189, 248, 0.14), transparent 70%),
+        radial-gradient(ellipse 60% 40% at 90% 20%, rgba(16, 185, 129, 0.08), transparent 65%),
+        linear-gradient(180deg, #090d16 0%, #0b1120 100%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ==========================================================================
+       Layout Container
+       ========================================================================== */
+    .app-shell {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 16px 14px 56px;
+    }
+
+    @media (min-width: 640px) {
+      .app-shell {
+        padding: 28px 20px 72px;
+      }
+    }
+
+    /* ==========================================================================
+       Glassmorphic Cards & Header
+       ========================================================================== */
+    .glass-card {
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-card);
+    }
+
+    .header-card {
+      padding: 20px 18px;
+      margin-bottom: 18px;
+    }
+
+    @media (min-width: 640px) {
+      .header-card {
+        padding: 26px 28px;
+        margin-bottom: 22px;
+      }
+    }
+
+    .header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .meta-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      border: 1px solid transparent;
+    }
+
+    .pill-price {
+      color: #7dd3fc;
+      background: var(--accent-soft);
+      border-color: rgba(56, 189, 248, 0.28);
+    }
+
+    .pill-closed {
+      color: var(--warn);
+      background: var(--warn-soft);
+      border-color: rgba(251, 191, 36, 0.28);
+    }
+
+    .btn-reset {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-strong);
+      background: rgba(30, 41, 59, 0.7);
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    .btn-reset:hover {
+      background: rgba(51, 65, 85, 0.85);
+      color: var(--text-primary);
+      border-color: rgba(148, 163, 184, 0.45);
+    }
+
+    .btn-reset:active {
+      transform: scale(0.97);
+    }
+
+    .btn-reset:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.45rem;
+      line-height: 1.22;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    @media (min-width: 640px) {
+      h1 {
+        font-size: 1.85rem;
+      }
+    }
+
+    .subtitle {
+      margin: 0 0 18px;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    @media (min-width: 640px) {
+      .subtitle {
+        font-size: 1rem;
+      }
+    }
+
+    /* Progress Tracker */
+    .progress-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      background: rgba(9, 13, 22, 0.62);
+      border: 1px solid var(--border);
+    }
+
+    .progress-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 8px;
+      font-size: 13px;
+    }
+
+    .progress-label {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .progress-stats {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--accent), var(--success));
+      transition: width 260ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* ==========================================================================
+       Sections
+       ========================================================================== */
+    .section-card {
+      padding: 18px 16px;
+      margin-bottom: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .section-card {
+        padding: 22px 24px;
+        margin-bottom: 20px;
+      }
+    }
+
+    .section-walkaway {
+      border-color: var(--danger-border);
+      background: linear-gradient(180deg, rgba(28, 15, 22, 0.84) 0%, rgba(17, 24, 39, 0.82) 100%);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-num {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+    }
+
+    .section-walkaway .section-num {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: rgba(248, 113, 113, 0.32);
+    }
+
+    h2 {
+      margin: 0;
+      font-size: 1.08rem;
+      line-height: 1.3;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    @media (min-width: 640px) {
+      h2 {
+        font-size: 1.18rem;
+      }
+    }
+
+    .section-sub {
+      margin: 3px 0 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .section-badge {
+      flex-shrink: 0;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* ==========================================================================
+       PowerShell Code Block & Copy Button
+       ========================================================================== */
+    .code-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 12px;
+      background: #060911;
+      border: 1px solid var(--border);
+      border-bottom: none;
+      border-top-left-radius: var(--radius-md);
+      border-top-right-radius: var(--radius-md);
+    }
+
+    .code-lang {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .btn-copy {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 34px;
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      background: var(--accent-soft);
+      color: #7dd3fc;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background var(--transition), color var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    .btn-copy:hover {
+      background: rgba(56, 189, 248, 0.24);
+      color: #e0f2fe;
+    }
+
+    .btn-copy:active {
+      transform: scale(0.97);
+    }
+
+    .btn-copy.copied {
+      background: var(--success-soft);
+      border-color: rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+    }
+
+    .code-block {
+      margin: 0;
+      padding: 14px 14px;
+      overflow-x: auto;
+      background: #05080f;
+      border: 1px solid var(--border);
+      border-bottom-left-radius: var(--radius-md);
+      border-bottom-right-radius: var(--radius-md);
+      font-family: var(--font-mono);
+      font-size: 12.2px;
+      line-height: 1.55;
+      color: #e2e8f0;
+      tab-size: 2;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (min-width: 640px) {
+      .code-block {
+        font-size: 12.8px;
+        padding: 16px 18px;
+      }
+    }
+
+    /* ==========================================================================
+       Expected PowerShell Results Breakdown
+       ========================================================================== */
+    .expected-panel {
+      margin-top: 14px;
+      padding: 14px;
+      border-radius: var(--radius-md);
+      background: rgba(9, 13, 22, 0.58);
+      border: 1px solid var(--border);
+    }
+
+    @media (min-width: 640px) {
+      .expected-panel {
+        padding: 16px 18px;
+      }
+    }
+
+    .expected-header {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin: 0 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--success);
+    }
+
+    .expected-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 680px) {
+      .expected-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .expected-item {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .expected-item-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 5px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .expected-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--success-soft);
+      color: #6ee7b7;
+      border: 1px solid rgba(16, 185, 129, 0.28);
+    }
+
+    .expected-output {
+      margin: 0;
+      font-size: 12.3px;
+      line-height: 1.48;
+      color: var(--text-secondary);
+    }
+
+    .expected-output code {
+      font-family: var(--font-mono);
+      font-size: 11.6px;
+      padding: 1px 5px;
+      border-radius: 4px;
+      background: rgba(56, 189, 248, 0.12);
+      color: #bae6fd;
+    }
+
+    .expected-warn {
+      display: block;
+      margin-top: 4px;
+      font-size: 11.8px;
+      color: #fca5a5;
+    }
+
+    /* ==========================================================================
+       Interactive Checklist Items
+       ========================================================================== */
+    .checklist {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .check-item {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-height: 52px;
+      padding: 12px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border);
+      background: rgba(15, 23, 42, 0.56);
+      cursor: pointer;
+      user-select: none;
+      transition: background var(--transition), border-color var(--transition), transform var(--transition);
+    }
+
+    @media (min-width: 640px) {
+      .check-item {
+        padding: 13px 16px;
+        gap: 14px;
+      }
+    }
+
+    .check-item:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+    }
+
+    .check-item:active {
+      transform: scale(0.992);
+    }
+
+    .section-walkaway .check-item {
+      border-color: rgba(248, 113, 113, 0.22);
+      background: rgba(24, 14, 20, 0.55);
+    }
+
+    .section-walkaway .check-item:hover {
+      border-color: rgba(248, 113, 113, 0.42);
+      background: rgba(38, 18, 28, 0.72);
+    }
+
+    /* Native accessible checkbox styled as thumb-friendly box */
+    .check-input {
+      position: relative;
+      flex-shrink: 0;
+      appearance: none;
+      -webkit-appearance: none;
+      width: 22px;
+      height: 22px;
+      margin: 1px 0 0;
+      border-radius: 6px;
+      border: 2px solid #64748b;
+      background: rgba(9, 13, 22, 0.85);
+      cursor: pointer;
+      transition: background var(--transition), border-color var(--transition);
+    }
+
+    .check-input:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .check-input:checked {
+      border-color: var(--success);
+      background: var(--success);
+    }
+
+    .check-input:checked::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 2.5px;
+      width: 5px;
+      height: 10px;
+      border: solid #052e16;
+      border-width: 0 2.4px 2.4px 0;
+      transform: rotate(42deg);
+    }
+
+    .section-walkaway .check-input {
+      border-color: rgba(248, 113, 113, 0.55);
+    }
+
+    .section-walkaway .check-input:checked {
+      border-color: var(--danger);
+      background: var(--danger);
+    }
+
+    .section-walkaway .check-input:checked::after {
+      border-color: #2b0606;
+    }
+
+    .check-content {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .check-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 6px 8px;
+    }
+
+    .check-label {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      transition: color var(--transition), opacity var(--transition);
+    }
+
+    .shop-loc {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #7dd3fc;
+    }
+
+    .check-desc {
+      margin: 3px 0 0;
+      font-size: 0.86rem;
+      line-height: 1.45;
+      color: var(--text-secondary);
+      transition: color var(--transition), opacity var(--transition);
+    }
+
+    /* Checked state styling */
+    .check-item.is-checked {
+      background: var(--surface-checked);
+      border-color: rgba(16, 185, 129, 0.34);
+    }
+
+    .section-walkaway .check-item.is-checked {
+      background: var(--surface-danger-checked);
+      border-color: rgba(248, 113, 113, 0.45);
+    }
+
+    .check-item.is-checked .check-label {
+      color: #a7f3d0;
+      text-decoration: line-through;
+      text-decoration-color: rgba(167, 243, 208, 0.45);
+    }
+
+    .section-walkaway .check-item.is-checked .check-label {
+      color: #fecaca;
+    }
+
+    .check-item.is-checked .check-desc {
+      color: var(--text-muted);
+      opacity: 0.85;
+    }
+
+    /* Live status toast / helper */
+    .status-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="app-shell">
+    <!-- ======================================================================
+         HEADER CARD
+         ====================================================================== -->
+    <header class="glass-card header-card">
+      <div class="header-top">
+        <div class="meta-pills">
+          <span class="pill pill-price" title="Recommended price range at Multiplan Center">
+            ৳36,000 – ৳37,500 (Max ৳40,000)
+          </span>
+          <span class="pill pill-closed" title="Multiplan Center weekly closure day">
+            Closed Tuesdays
+          </span>
+        </div>
+
+        <button type="button" id="resetBtn" class="btn-reset" aria-label="Reset all checkboxes">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+            <path d="M3 3v5h5" />
+          </svg>
+          Reset Checks
+        </button>
+      </div>
+
+      <h1>Multiplan Used Laptop Buying Checklist</h1>
+      <p class="subtitle">HP EliteBook 845 G8 (Ryzen 5 PRO 5650U, 16GB DDR4, 512GB NVMe, 14" FHD IPS)</p>
+
+      <div class="progress-box" aria-live="polite">
+        <div class="progress-header">
+          <span class="progress-label">Inspection Progress</span>
+          <span id="progressText" class="progress-stats">0 / 20 checked (0%)</span>
+        </div>
+        <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+          <div id="progressFill" class="progress-fill"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======================================================================
+         SECTION 1: 5-SECOND POWERSHELL CHECK
+         ====================================================================== -->
+    <section class="glass-card section-card" aria-labelledby="sec1-title">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-num">1</span>
+          <div>
+            <h2 id="sec1-title">5-Second PowerShell Check</h2>
+            <p class="section-sub">Run in PowerShell / Terminal on the shop laptop to verify specs &amp; battery</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="code-toolbar">
+        <span class="code-lang">PowerShell</span>
+        <button type="button" id="copyCmdBtn" class="btn-copy" aria-label="Copy PowerShell commands">
+          <svg id="copyIcon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+          <span id="copyBtnText">Copy Commands</span>
+        </button>
+      </div>
+      <pre id="psCommands" class="code-block">Get-CimInstance Win32_Processor | Select Name, NumberOfCores, NumberOfLogicalProcessors
+Get-CimInstance Win32_PhysicalMemory | Select DeviceLocator, @{N="GB";E={$_.Capacity/1GB}}, Speed
+Get-PhysicalDisk | Select FriendlyName, @{N="GB";E={[math]::Round($_.Size/1GB)}}, HealthStatus
+powercfg /batteryreport /output "$env:USERPROFILE\Desktop\battery.html"; ii "$env:USERPROFILE\Desktop\battery.html"</pre>
+
+      <div class="expected-panel" aria-label="Expected PowerShell Output Reference">
+        <div class="expected-header">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+            <polyline points="22 4 12 14.01 9 11.01" />
+          </svg>
+          <span>Expected Result (What You Must See)</span>
+        </div>
+
+        <div class="expected-grid">
+          <div class="expected-item">
+            <div class="expected-item-title">
+              <span>1. CPU Check</span>
+              <span class="expected-tag">6C / 12T</span>
+            </div>
+            <p class="expected-output">
+              <code>AMD Ryzen 5 PRO 5650U</code> &bull; <code>NumberOfCores: 6</code> &bull; <code>LogicalProcessors: 12</code>
+              <span class="expected-warn">Reject if it says 4650U (older 845 G7).</span>
+            </p>
+          </div>
+
+          <div class="expected-item">
+            <div class="expected-item-title">
+              <span>2. RAM Check</span>
+              <span class="expected-tag">Dual-Channel</span>
+            </div>
+            <p class="expected-output">
+              Two rows (<code>DIMM 0</code> &amp; <code>DIMM 1</code>), each showing <code>GB: 8</code> (16GB total) and <code>Speed: 3200</code> (or <code>2667</code>).
+            </p>
+          </div>
+
+          <div class="expected-item">
+            <div class="expected-item-title">
+              <span>3. SSD Health Check</span>
+              <span class="expected-tag">Healthy</span>
+            </div>
+            <p class="expected-output">
+              <code>GB: 477</code> (512GB NVMe SSD) and <code>HealthStatus: Healthy</code>.
+              <span class="expected-warn">Reject if Warning or Unhealthy.</span>
+            </p>
+          </div>
+
+          <div class="expected-item">
+            <div class="expected-item-title">
+              <span>4. Battery Health Report</span>
+              <span class="expected-tag">&ge; 80%</span>
+            </div>
+            <p class="expected-output">
+              Opens <code>battery.html</code>. Divide <code>FULL CHARGE CAPACITY</code> &divide; <code>DESIGN CAPACITY</code> &ge; <code>0.80</code> (e.g., Design <code>53,015 mWh</code> &rarr; Full Charge <code>&ge; 42,412 mWh</code>).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 2: HARDWARE INSPECTION CHECKLIST
+         ====================================================================== -->
+    <section class="glass-card section-card" aria-labelledby="sec2-title">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-num">2</span>
+          <div>
+            <h2 id="sec2-title">Hardware Inspection Checklist</h2>
+            <p class="section-sub">Verify each component before negotiating final payment</p>
+          </div>
+        </div>
+        <span class="section-badge" id="sec2-badge">0 / 7</span>
+      </div>
+
+      <div class="checklist" id="hardwareList">
+        <label class="check-item" data-id="hw-1">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">CPU &amp; Specs</span>
+            </div>
+            <p class="check-desc">Confirm Ryzen 5 PRO 5650U (6C/12T), 16GB RAM (2x 8GB slots), 512GB NVMe SSD (Healthy).</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-2">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Battery Health</span>
+            </div>
+            <p class="check-desc">Full Charge Capacity &gt;= 80% of Design Capacity in battery.html.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-3">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">BIOS &amp; Security (F10 on boot)</span>
+            </div>
+            <p class="check-desc">No BIOS Admin password; Absolute/Computrace Inactive or Not Activated; BIOS serial matches bottom sticker.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-4">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Display &amp; Hinges</span>
+            </div>
+            <p class="check-desc">1920x1080 FHD IPS; check white/black/RGB screens for dead pixels, white pressure spots, or bleed; hinges tight and smooth.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-5">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Ports &amp; Charging</span>
+            </div>
+            <p class="check-desc">Test BOTH left USB-C ports (charging + data), BOTH USB-A ports, HDMI output, and 3.5mm audio jack.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-6">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Input &amp; Peripherals</span>
+            </div>
+            <p class="check-desc">Test every key + backlight, trackpad gestures/clicks, PointStick, Wi-Fi, Bluetooth, webcam + privacy shutter, and mics.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="hw-7">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Thermals &amp; Charger</span>
+            </div>
+            <p class="check-desc">3-5 min load test (no fan grinding or throttling); clean Torx screws; original 65W HP USB-C charger included.</p>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 3: NON-NEGOTIABLE WALK-AWAY RULES
+         ====================================================================== -->
+    <section class="glass-card section-card section-walkaway" aria-labelledby="sec3-title">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-num">3</span>
+          <div>
+            <h2 id="sec3-title">Non-Negotiable Walk-Away Rules</h2>
+            <p class="section-sub">Walk away immediately if any of these red flags are present</p>
+          </div>
+        </div>
+        <span class="section-badge" id="sec3-badge">0 / 6</span>
+      </div>
+
+      <div class="checklist" id="walkawayList">
+        <label class="check-item" data-id="wa-1">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Low Battery</span>
+            </div>
+            <p class="check-desc">Battery health below 80% (unless shop replaces on the spot with a verified healthy unit).</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="wa-2">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Fake Model</span>
+            </div>
+            <p class="check-desc">Older 845 G7 (Ryzen 5 PRO 4650U) passed off as an 845 G8.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="wa-3">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Security Locks</span>
+            </div>
+            <p class="check-desc">Any BIOS password, MDM/corporate lock, or active Computrace/Absolute state.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="wa-4">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Panel Defects</span>
+            </div>
+            <p class="check-desc">White pressure marks on screen, dead pixels, or lid-angle flickering.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="wa-5">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Faulty Ports</span>
+            </div>
+            <p class="check-desc">Either USB-C port fails to charge or transfer data reliably.</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="wa-6">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">No Warranty</span>
+            </div>
+            <p class="check-desc">Shop refuses a written 10-15 day full replacement guarantee + serial number on the cash memo.</p>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SECTION 4: BEST MULTIPLAN CENTER SHOPS
+         ====================================================================== -->
+    <section class="glass-card section-card" aria-labelledby="sec4-title">
+      <div class="section-head">
+        <div class="section-title-wrap">
+          <span class="section-num">4</span>
+          <div>
+            <h2 id="sec4-title">Best Multiplan Center Shops (New Elephant Road — Closed Tuesdays)</h2>
+            <p class="section-sub">Track shops visited as you compare stock, price, and physical grade</p>
+          </div>
+        </div>
+        <span class="section-badge" id="sec4-badge">0 / 5</span>
+      </div>
+
+      <div class="checklist" id="shopsList">
+        <label class="check-item" data-id="sh-1">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Mr. Tech</span>
+              <span class="shop-loc">— Level 9, Shop 960</span>
+            </div>
+            <p class="check-desc">Benchmark 16GB/512GB listing ~৳36,500</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="sh-2">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Best Laptop BD</span>
+              <span class="shop-loc">— Level 3, Shop 305</span>
+            </div>
+            <p class="check-desc">Corporate imports, transparent pricing &amp; replacement warranty</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="sh-3">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Silicon Tech</span>
+              <span class="shop-loc">— Level 3, Shops 330, 364 &amp; 365</span>
+            </div>
+            <p class="check-desc">Large stock to compare multiple units side by side</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="sh-4">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Row Tech</span>
+              <span class="shop-loc">— Level 3, Shop 341</span>
+            </div>
+            <p class="check-desc">Solid Level 3 backup for EliteBooks &amp; ThinkPads</p>
+          </div>
+        </label>
+
+        <label class="check-item" data-id="sh-5">
+          <input type="checkbox" class="check-input" />
+          <div class="check-content">
+            <div class="check-title-row">
+              <span class="check-label">Computer Zone</span>
+              <span class="shop-loc">— Level 9, Shop 936</span>
+            </div>
+            <p class="check-desc">Right near Mr. Tech for quick condition/price comparison</p>
+          </div>
+        </label>
+      </div>
+    </section>
+
+    <p class="status-note">Checkmarks automatically save to your browser on this device.</p>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "multiplan_845g8_checklist_v1";
+
+      const items = Array.from(document.querySelectorAll(".check-item"));
+      const resetBtn = document.getElementById("resetBtn");
+      const copyCmdBtn = document.getElementById("copyCmdBtn");
+      const copyBtnText = document.getElementById("copyBtnText");
+      const psCommandsEl = document.getElementById("psCommands");
+
+      const progressTextEl = document.getElementById("progressText");
+      const progressFillEl = document.getElementById("progressFill");
+      const progressBarEl = document.getElementById("progressBar");
+
+      const sec2Badge = document.getElementById("sec2-badge");
+      const sec3Badge = document.getElementById("sec3-badge");
+      const sec4Badge = document.getElementById("sec4-badge");
+
+      /**
+       * Safely reads saved checked item IDs from localStorage.
+       * @returns {Set<string>}
+       */
+      function loadSavedState() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (!raw) return new Set();
+          const parsed = JSON.parse(raw);
+          return Array.isArray(parsed) ? new Set(parsed) : new Set();
+        } catch (err) {
+          return new Set();
+        }
+      }
+
+      /**
+       * Persists current checked item IDs to localStorage.
+       */
+      function saveState() {
+        try {
+          const checkedIds = items
+            .filter((item) => {
+              const input = item.querySelector(".check-input");
+              return input && input.checked;
+            })
+            .map((item) => item.getAttribute("data-id"))
+            .filter(Boolean);
+
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(checkedIds));
+        } catch (err) {
+          // Ignore storage quota or private-mode errors gracefully
+        }
+      }
+
+      /**
+       * Updates visual styles on a single check item based on its checkbox state.
+       * @param {HTMLElement} item
+       */
+      function syncItemVisual(item) {
+        const input = item.querySelector(".check-input");
+        if (!input) return;
+        item.classList.toggle("is-checked", input.checked);
+      }
+
+      /**
+       * Recalculates and renders overall and per-section progress counters.
+       */
+      function updateProgress() {
+        const total = items.length;
+        const checkedCount = items.filter((item) => {
+          const input = item.querySelector(".check-input");
+          return input && input.checked;
+        }).length;
+
+        const pct = total > 0 ? Math.round((checkedCount / total) * 100) : 0;
+
+        progressTextEl.textContent = `${checkedCount} / ${total} checked (${pct}%)`;
+        progressFillEl.style.width = `${pct}%`;
+        progressBarEl.setAttribute("aria-valuenow", String(pct));
+
+        const countSection = (selector) => {
+          const secItems = Array.from(document.querySelectorAll(`${selector} .check-item`));
+          const secChecked = secItems.filter((el) => {
+            const cb = el.querySelector(".check-input");
+            return cb && cb.checked;
+          }).length;
+          return `${secChecked} / ${secItems.length}`;
+        };
+
+        sec2Badge.textContent = countSection("#hardwareList");
+        sec3Badge.textContent = countSection("#walkawayList");
+        sec4Badge.textContent = countSection("#shopsList");
+      }
+
+      /**
+       * Copies text to clipboard using modern Clipboard API with execCommand fallback.
+       * @param {string} text
+       * @returns {Promise<boolean>}
+       */
+      async function copyToClipboard(text) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch (err) {
+            // Fall through to execCommand fallback
+          }
+        }
+
+        try {
+          const textarea = document.createElement("textarea");
+          textarea.value = text;
+          textarea.setAttribute("readonly", "");
+          textarea.style.position = "fixed";
+          textarea.style.top = "-9999px";
+          textarea.style.left = "-9999px";
+          document.body.appendChild(textarea);
+          textarea.select();
+          textarea.setSelectionRange(0, textarea.value.length);
+          const ok = document.execCommand("copy");
+          document.body.removeChild(textarea);
+          return Boolean(ok);
+        } catch (err) {
+          return false;
+        }
+      }
+
+      // Initialize state from localStorage
+      const savedSet = loadSavedState();
+      items.forEach((item) => {
+        const id = item.getAttribute("data-id");
+        const input = item.querySelector(".check-input");
+        if (input && id && savedSet.has(id)) {
+          input.checked = true;
+        }
+        syncItemVisual(item);
+
+        if (input) {
+          input.addEventListener("change", () => {
+            syncItemVisual(item);
+            saveState();
+            updateProgress();
+          });
+        }
+      });
+
+      updateProgress();
+
+      // Reset all checks
+      resetBtn.addEventListener("click", () => {
+        items.forEach((item) => {
+          const input = item.querySelector(".check-input");
+          if (input) {
+            input.checked = false;
+          }
+          syncItemVisual(item);
+        });
+        saveState();
+        updateProgress();
+      });
+
+      // Copy PowerShell commands with visual feedback
+      let copyTimeoutId = null;
+      copyCmdBtn.addEventListener("click", async () => {
+        const commandText = psCommandsEl.textContent || "";
+        const success = await copyToClipboard(commandText.trim());
+
+        if (copyTimeoutId) {
+          window.clearTimeout(copyTimeoutId);
+        }
+
+        if (success) {
+          copyCmdBtn.classList.add("copied");
+          copyBtnText.textContent = "Copied!";
+          copyTimeoutId = window.setTimeout(() => {
+            copyCmdBtn.classList.remove("copied");
+            copyBtnText.textContent = "Copy Commands";
+          }, 1800);
+        } else {
+          copyBtnText.textContent = "Select & Copy";
+          copyTimeoutId = window.setTimeout(() => {
+            copyBtnText.textContent = "Copy Commands";
+          }, 1800);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
